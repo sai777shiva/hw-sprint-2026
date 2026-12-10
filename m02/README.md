@@ -7,8 +7,8 @@ Each code block below is a separate HDLBits submission. Do not paste all five mo
 - [x] AND gate using `assign`
 - [x] 2-to-1 mux using `assign`
 - [x] Half adder using `assign`
-- [ ] AND gate using `always @(*)`
-- [ ] 2-to-1 mux using `always @(*)`
+- [ x] AND gate using `always @(*)`
+- [ x] 2-to-1 mux using `always @(*)`
 
 ## 1. AND gate — assign
 
